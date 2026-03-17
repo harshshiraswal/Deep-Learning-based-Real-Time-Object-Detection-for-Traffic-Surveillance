@@ -1,0 +1,27 @@
+# config.yaml
+model_path: "yolov8n.pt"
+confidence_threshold: 0.4
+iou_threshold: 0.45
+target_classes: [2, 3, 5, 7]  # car, motorcycle, bus, truck
+
+max_disappeared: 50
+max_distance: 75
+
+# FIXED: Use lists instead of tuples for YAML compatibility
+counting_lines:
+  - - [100, 300]   # First point
+    - [600, 300]   # Second point
+
+line_directions: ['down']
+
+class_colors:
+  2: [0, 255, 0]    # Car - Green
+  3: [0, 0, 255]    # Motorcycle - Blue  
+  5: [255, 255, 0]  # Bus - Cyan
+  7: [255, 0, 255]  # Truck - Magenta
+
+class_names:
+  2: "Car"
+  3: "Motorcycle"
+  5: "Bus"
+  7: "Truck"
